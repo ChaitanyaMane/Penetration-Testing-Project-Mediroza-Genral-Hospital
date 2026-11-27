@@ -1,7 +1,5 @@
 # Penetration-Testing-Project-Mediroza-Genral-Hospital
 
-**![](images/image1.jpg)**
-
 # Table of contents
 
 **page**
@@ -44,7 +42,8 @@
 
 # Scope task
 
-![](images/image2.png)
+![](<img width="1134" height="547" alt="image2" src="https://github.com/user-attachments/assets/f77c535a-0ee2-4fa3-b6a9-5afaedb10ffc" />
+)
 
 # EXECUTIVE SUMMARY
 
@@ -85,7 +84,8 @@ M1
 
 ## 2.1 Task M1
 
-![](images/image3.png)
+![](<img width="961" height="542" alt="M1" src="https://github.com/user-attachments/assets/06995ba5-0468-442b-ac6e-c183083dcdd0" />
+)
 
 ## 2.2 what I do
 
@@ -133,29 +133,32 @@ URL of the ICANN Whois Inaccuracy Complaint Form: <https://www.icann.org/wicf/>
 
 ## 2.4 sql injection
 
-# am try
-
 <https://medirozahospital.com/patient/login.php>
 
-![](images/image4.png)
+![](<img width="707" height="708" alt="SQL Vulnerability" src="https://github.com/user-attachments/assets/0e3d6be0-df5b-41de-b3c9-3e471389ab7d" />
+)
 
 Warning: mysqli_query(): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''' at line 1
 
 So I do admin' in username input and then page login succeed to bypass with sql injection
 
-![](images/image5.png)![](images/image6.png)
+![](<img width="1586" height="788" alt="SQLi " src="https://github.com/user-attachments/assets/e8f22e48-9f3d-457c-b362-c86472eec340" />
+)![](<img width="1732" height="926" alt="Lab Report PDF" src="https://github.com/user-attachments/assets/618faa49-9a66-4ffa-8227-a796a5b078c2" />
+)
 
 # Findings and Proof of Exploitation
 
 M2
 
-![](images/image7.png)
+![](<img width="1132" height="628" alt="M2" src="https://github.com/user-attachments/assets/561d2d44-111d-4a9b-8ed5-84c6b9537d01" />
+)
 
 ## 3.1 how I do to open pdf
 
 After I access bypass patient login with sql I can download 3 file and use <https://networkwalks.com/password-cracker/> to open pdf before that I Extracted hash script pdf use <https://www.onlinehashcrack.com/tools-pdf-hash-extractor.php#extract> and save result extract to the txt file and import that text \$pdf\$ to <https://networkwalks.com/password-cracker/> .
 
-![](images/image8.png)
+![](<img width="1316" height="846" alt="hash calculator" src="https://github.com/user-attachments/assets/6f7ad7fe-07a7-4c69-b7d8-b720725be0c5" />
+)
 
 Password
 
@@ -163,31 +166,38 @@ Patient_report_1
 
 Password : 123456
 
-![](images/image9.png)
+![](<img width="1132" height="762" alt="PDF 1 Pass" src="https://github.com/user-attachments/assets/6500ad81-9c0a-44ba-8db5-a8fa286833e5" />
+)
 
-![](images/image10.png)
+![](<img width="972" height="701" alt="Report 1" src="https://github.com/user-attachments/assets/bbef2bbf-948b-49ed-a12d-4ec40e948322" />
+)
 
 Dokumen : patient_report_2
 
 Password : password
 
-![](images/image11.png)
+![](<img width="1161" height="867" alt="PDF 2 Pass" src="https://github.com/user-attachments/assets/d8aec8de-95d2-48ba-9a19-e1587f443925" />
+)
 
-![](images/image12.png)
+![](<img width="1136" height="768" alt="Report 2" src="https://github.com/user-attachments/assets/829fd80a-0a32-4400-8111-bc031de8c44d" />
+)
 
 ## 3.1 special case patient_report_3
 
 \# to open patient_report_3 am use <https://networkwalks.com/password-cracker/> with add wordlist **rockyou.txt**
 
-![](images/image13.png)
+![](<img width="558" height="518" alt="PDF 3 Pass" src="https://github.com/user-attachments/assets/9f06abaa-16ae-4770-937c-e2ce13332c6a" />
+)
 
-![](images/image14.png)
+![](<img width="1183" height="768" alt="Report 3" src="https://github.com/user-attachments/assets/44b5f176-e6f9-4e36-bc09-555edb0e1e37" />
+)
 
 # Findings and Proof of Exploitation
 
 M3
 
-![](images/image15.png)
+![](<img width="1114" height="580" alt="M3" src="https://github.com/user-attachments/assets/960e9b21-7075-40bd-aedf-d4335668ecf1" />
+)
 
 ## 3.1 ffuf
 
@@ -234,7 +244,8 @@ So I do to try access :
 
 <https://medirozahospital.com/old/>
 
-![](images/image16.png)
+![](<img width="1776" height="543" alt="img last" src="https://github.com/user-attachments/assets/10ae7593-5a9c-4ad2-b503-8b177c0e9076" />
+)
 
 I found sql file mediroza_db_backup_2019.sql and extract to excel
 
