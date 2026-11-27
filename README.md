@@ -42,8 +42,7 @@
 
 # Scope task
 
-![](<img width="1134" height="547" alt="image2" src="https://github.com/user-attachments/assets/f77c535a-0ee2-4fa3-b6a9-5afaedb10ffc" />
-)
+![](<img width="1134" height="547" alt="image2" src="https://github.com/user-attachments/assets/f77c535a-0ee2-4fa3-b6a9-5afaedb10ffc" />)
 
 # EXECUTIVE SUMMARY
 
